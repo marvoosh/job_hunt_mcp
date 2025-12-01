@@ -1,0 +1,2 @@
+[console_scripts]
+job-hunt-mcp = job_hunt_mcp.server:main
